@@ -1,0 +1,1 @@
+This Page help for understand each of duty pages.
